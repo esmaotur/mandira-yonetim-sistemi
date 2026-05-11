@@ -51,9 +51,4 @@ Projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları i
    python hosgeldiniz.py
    ```
 
-## Ekran Görüntüleri
-
-*(Projenize ait giriş, menü ve süt takip ekran görüntüsü gibi görselleri buraya ekleyebilirsiniz)*
-
----
 *Geliştirici: Esma Otur*
