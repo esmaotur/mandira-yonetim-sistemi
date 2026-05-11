@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>menu</class>
+ <widget class="QDialog" name="menu">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1066</width>
+    <height>850</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Menü</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QWidget" name="widget" native="true">
+     <property name="styleSheet">
+      <string notr="true">background-color: rgb(255, 255, 255);</string>
+     </property>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>70</y>
+        <width>311</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 75 italic 16pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Mandıra Yönetim Sistemi</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>90</x>
+        <y>130</y>
+        <width>411</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 75 italic 10pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Lütfen yapmak istediğiniz işlemi seçiniz.</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnsuttakip">
+      <property name="geometry">
+       <rect>
+        <x>80</x>
+        <y>370</y>
+        <width>411</width>
+        <height>171</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 75 italic 10pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Süt Üretimi Takibi</string>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>icon/inek18.png</normaloff>icon/inek18.png</iconset>
+      </property>
+      <property name="iconSize">
+       <size>
+        <width>240</width>
+        <height>200</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnhayvanbilgi">
+      <property name="geometry">
+       <rect>
+        <x>80</x>
+        <y>180</y>
+        <width>411</width>
+        <height>171</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 75 italic 10pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Hayvan Bilgilerini Giriş Ekranı</string>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>icon/inek6.jpg</normaloff>icon/inek6.jpg</iconset>
+      </property>
+      <property name="iconSize">
+       <size>
+        <width>170</width>
+        <height>170</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnhayvankesim">
+      <property name="geometry">
+       <rect>
+        <x>90</x>
+        <y>600</y>
+        <width>401</width>
+        <height>171</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 75 italic 10pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Hayvan Kesim Bilgileri</string>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>icon/inek23.jpg</normaloff>icon/inek23.jpg</iconset>
+      </property>
+      <property name="iconSize">
+       <size>
+        <width>200</width>
+        <height>260</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btncikis">
+      <property name="geometry">
+       <rect>
+        <x>850</x>
+        <y>730</y>
+        <width>111</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+font: 75 italic 10pt &quot;Arial&quot;;
+background-color: rgb(186, 49, 49);</string>
+      </property>
+      <property name="text">
+       <string>ÇIKIŞ</string>
+      </property>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
