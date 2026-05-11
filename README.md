@@ -45,7 +45,7 @@ Projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları i
 3. Terminal veya komut satırından `src` klasörüne gidin:
    ```bash
    cd src
-   ```
+   ``
 4. Uygulamayı başlatın:
    ```bash
    python hosgeldiniz.py
